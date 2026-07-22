@@ -209,6 +209,8 @@ Key fixes applied between iterations:
 
 Drop the `.skill` file into your Claude skills directory and reload.
 
+or better use the Forensic Writing Style Analysis & Cloning.zip
+
 ---
 
 ## Licence
